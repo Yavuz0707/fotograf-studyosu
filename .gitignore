@@ -1,0 +1,16 @@
+# Yerel yapılandırma ve kimlik bilgileri / Local configuration and credentials
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+credentials*.json
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Yerel çıktılar / Local output
+node_modules/
+*.log
+iyilestirilmis.*
